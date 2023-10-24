@@ -1,4 +1,4 @@
-Welcome to the watanabe3tipapa.github.io wiki!
+# Welcome to Wiki!
 
-wikiも2021.9.30から開始します。
+> ### wikiも2021-09-30から開始していましたが、現在「非公開」としています。
 
